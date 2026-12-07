@@ -18,7 +18,7 @@ overrides:
   serialize-javascript@<7.1.3: "7.1.3"
   fast-uri@<3.1.9: "3.1.9"
   terser@<5.51.3: "5.51.3"
-  # workbox-build 7.4.1（最新）が glob ^11、filelist 2.0.2（最新）が minimatch ^10 を求めるため、修正版へ上書きする
+  # workbox-build 7.4.1（最新）が glob ^11、jake 10.9.4 経由の filelist 1.0.6 が minimatch ^5 を求めるため、修正版へ上書きする
   "glob@>=9.0.0 <14.0.6": "14.0.6"
   "minimatch@<11.0.10": "11.0.10"
 
