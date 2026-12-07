@@ -20,7 +20,7 @@ overrides:
   terser@<5.51.3: "5.51.3"
   # workbox-build 7.4.1（最新）が glob ^11、filelist 2.0.2（最新）が minimatch ^10 を求めるため、修正版へ上書きする
   "glob@>=9.0.0 <14.0.6": "14.0.6"
-  "minimatch@<11.0.8": "11.0.8"
+  "minimatch@<11.0.10": "11.0.10"
 
 # 公開から3日未満の版を取得しない。pnpm 11 は .npmrc の minimum-release-age を読まないため、ここに書く。
 minimumReleaseAge: 4320 # 60 * 24 * 3 = 3日（分）
