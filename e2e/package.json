@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "pdf-lib": "^1.17.1",
     "typescript": "^7.0.2"
   }
